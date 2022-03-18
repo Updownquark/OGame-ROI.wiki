@@ -8,9 +8,9 @@ Double-click the jar file to run it.
 # Setting up your account
 The first thing to do is create an account.  Click the "+" sign at the top of the app to create an account.  In the **Settings** tab that appears, input the settings of your universe.
 
-In the **Planets** tab, tell the app your research levels for the account
+In the **Builds** tab, tell the app your research levels for the account
 
-Next, add your planets.  In the **Planets** tab, click the "+" sign and Put in your planet's data, especially
+Next, add your planets.  In the **Builds** tab, click the "+" sign and Put in your planet's data, especially
 * Temperatures
 * Buildings
 * Crawlers and sats
@@ -18,7 +18,7 @@ Next, add your planets.  In the **Planets** tab, click the "+" sign and Put in y
 You can tell it your other ships and defenses too, if you like.
 
 # Goals
-Next, set your goals for the account.  You can put your goals in the same place as the research and planet data, in the **Planets** tab.
+Next, set your goals for the account.  You can put your goals in the same place as the research and planet data, in the **Builds** tab.
 Most of the fields support a "LL/GG" format, where "LL" is the current level of your planet and "GG" is your goal for that field.  For example, if you have a level 35 metal mine on a planet, but you're planning to upgrade it twice soon, put in "35/37".  If you already have "35" for the mine, you can just type "/37" and the 35 will be kept.  Similarly, after the field says "35/37", you can enter "36/" to change the current level while keeping the goal level the same.  If you enter "35", both the current level and the goal will be set to 35, i.e. your metal mine is level 35 and you have no goal to change it soon.
 
 If you have any buildings or research currently upgrading, you can set those in the "Upgrade" research field or under "Upgrd" for the planet.  When an upgrade finishes, you can select "Done" in the upgrade field to automatically clear the upgrade and level the correct building/research by one.
