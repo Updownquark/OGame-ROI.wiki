@@ -1,5 +1,5 @@
 # Installation
-To install the OCcountant, first you need Java.  If you don't have it installed already, go to [java.com](www.java.com) and download and install it.
+To install the OCcountant, first you need Java.  If you don't have it installed already, go to [java.com](http://www.java.com) and download and install it.
 
 After java is installed, download the latest version of the OCcountant from the [releases](https://github.com/Updownquark/OGame-ROI/releases) page.  The jar file is the one you need.
 
